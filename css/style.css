@@ -1,0 +1,192 @@
+:root {
+    --primary-color: #4891ff;
+    --light-color: #f4f4f6;
+    --dark-color: #111;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    color: #f4f4f6;
+    line-height: 1.5;
+    overflow: hidden;
+}
+
+ul {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+h1,
+h2 {
+    margin: 10px 0;
+    color: var(--dark-color);
+}
+
+p {
+    margin: 10px 0;
+}
+
+img {
+    max-width: 100%;
+}
+
+.header {
+    background-color: #fff;
+    color: var(--dark-color);
+    height: 100px;
+    margin: 10px;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+    overflow: auto;
+}
+
+.header .flex {
+    justify-content: space-between;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+/* ul desing  */
+.container ul {
+    display: flex;
+}
+
+.container a {
+    color: var(--dark-color);
+    display: block;
+    font-weight: 900;
+    padding: 10px 20px;
+
+}
+
+.container .btn {
+    background-color: var(--light-color);
+    border-radius: 8px;
+    border: 0;
+    outline: 0;
+    padding: 10px 20px;
+    font-weight: 900;
+    font-size: 1rem;
+    position: relative;
+
+
+}
+
+.btn.left {
+    overflow: hidden;
+}
+
+.btn.left::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    border-radius: 5px;
+    height: 100%;
+    z-index: 1;
+    transition: left 0.15s ease-in-out;
+    background-color: #4891ff;
+}
+
+.btn.left:hover::after {
+    left: 0;
+}
+
+.btn.left span {
+    position: relative;
+    z-index: 2;
+    transform: color 0.15s ease-in-out;
+}
+
+.btn.left:hover span {
+    color: var(--light-color);
+    font-weight: 900;
+}
+
+.logo-mobile {
+    font-size: 2rem;
+    font-weight: 900;
+    display: none;
+}
+
+
+
+.text-left {
+    font-size: 3rem;
+    font-weight: 900;
+}
+
+.text-left-bg {
+    color: var(--primary-color);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.container p {
+    color: var(--dark-color);
+}
+
+
+
+.bg {
+    background-image: url(/images/hero-bg.png);
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    height: 550px;
+}
+
+
+.text-left {
+    max-width: 700px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.showe-case p {
+    max-width: 500px;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+
+.showe-case .btns {
+    padding: 13px 20px;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #fff;
+    font-weight: 700;
+}
+
+
+
+.showe-case .btn-1 {
+    background-color: var(--primary-color);
+
+}
+
+.showe-case .btn-2 {
+    color: var(--dark-color);
+}
